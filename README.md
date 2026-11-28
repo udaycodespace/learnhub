@@ -368,7 +368,6 @@ Ideas welcome. Open a Discussion.
 
 <a href="https://github.com/MOHITKOURAV01"><img src="https://github.com/MOHITKOURAV01.png?size=100" width="60" height="60" alt="MOHITKOURAV01" title="MOHITKOURAV01"/></a>
 <a href="https://github.com/Jidnyasa-P"><img src="https://github.com/Jidnyasa-P.png?size=100" width="60" height="60" alt="Jidnyasa-P" title="Jidnyasa-P"/></a>
-<a href="https://github.com/sujalv28"><img src="https://github.com/sujalv28.png?size=100" width="60" height="60" alt="sujalv28" title="sujalv28"/></a>
 <a href="https://github.com/teja-311"><img src="https://github.com/teja-311.png?size=100" width="60" height="60" alt="teja-311" title="teja-311"/></a>
 <a href="https://github.com/Taniya-H"><img src="https://github.com/Taniya-H.png?size=100" width="60" height="60" alt="Taniya-H" title="Taniya-H"/></a>
 <a href="https://github.com/Aryanbuha890"><img src="https://github.com/Aryanbuha890.png?size=100" width="60" height="60" alt="Aryanbuha890" title="Aryanbuha890"/></a>
