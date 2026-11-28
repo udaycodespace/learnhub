@@ -1,15 +1,15 @@
 <div align="center">
 
-# LearnHub
+# LearnHub 🎓
 
-**Learn something. Build something. Leave something better.**
+**Learn something. Build something. Leave something better.** ✨
 
 An open-source e-learning platform built with the MERN stack.
 
 [![Stars](https://img.shields.io/github/stars/udaycodespace/learnhub?style=flat-square&logo=github&color=2563EB)](https://github.com/udaycodespace/learnhub/stargazers)
 [![Forks](https://img.shields.io/github/forks/udaycodespace/learnhub?style=flat-square&logo=github&color=7C3AED)](https://github.com/udaycodespace/learnhub/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](LICENSE)
-[![Status: MVP](https://img.shields.io/badge/Status-MVP-0EA5E9?style=flat-square)](#roadmap)
+[![Status: MVP](https://img.shields.io/badge/Status-MVP-0EA5E9?style=flat-square)](#roadmap-)
 [![ECSoC 2026](https://img.shields.io/badge/ECSoC-2026-7C3AED?style=flat-square)](https://summerofcode.xyz/)
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -23,37 +23,49 @@ An open-source e-learning platform built with the MERN stack.
 
 ---
 
-## About
+## About 📖
 
 LearnHub is a complete e-learning platform in one codebase: login, courses, enrollment, video lessons, progress tracking, certificates and admin tools.
 
 It is small enough to read in a weekend, and real enough to learn from.
 
 > [!NOTE]
-> Payments are mocked and videos are stored locally. Real payments and cloud storage are on the [roadmap](#roadmap).
+> Payments are mocked and videos are stored locally. Real payments and cloud storage are on the [roadmap](#roadmap-).
+
+---
+
+## Open source programs 🌍
 
 <div align="center">
 
 <a href="https://www.summerofcode.xyz/"><img src="assets/ECSoC26.webp" alt="ECSoC '26" width="200"/></a>
 
-Part of **ECSoC '26** (July 1 to August 31, 2026)
-
 </div>
+
+LearnHub is part of **ECSoC '26** (July 1 to August 31, 2026), an open source competition and mentorship program.
+
+| | Who | When |
+|:---|:---|:---|
+| **ECSoC contributors** 🏆 | Joined through the program | July 1 to August 31, 2026 |
+| **Everyone else** 💙 | Anyone who wants to help | Any time, all year |
+
+> [!TIP]
+> You do not have to be in ECSoC to contribute. Issues and pull requests are open outside the program dates too, and you are always welcome here.
 
 ---
 
-## How it works
+## How it works ⚙️
 
-### Use cases
+### Use cases 🧩
 
 Who can do what on the platform.
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','lineColor':'#64748B','clusterBkg':'#F8FAFC','clusterBorder':'#CBD5E1'}}}%%
 flowchart TD
-    S(["Student"])
-    T(["Teacher"])
-    A(["Admin"])
+    S(["Student 🎓"])
+    T(["Teacher 👨‍🏫"])
+    A(["Admin 🛡️"])
 
     subgraph SYS["LearnHub"]
         direction TB
@@ -87,7 +99,7 @@ flowchart TD
     class U9,U10 aUse
 ```
 
-### Enroll and learn
+### Enroll and learn 🎬
 
 What happens between the browser, the API and the database.
 
@@ -117,17 +129,17 @@ sequenceDiagram
     S->>FE: Complete a lesson
     FE->>API: Update progress
     API->>DB: Save progress
-    Note over S,DB: When all lessons are done, the student can download a PDF certificate
+    Note over S,DB: When all lessons are done, the student can download a PDF certificate 🏆
 ```
 
-### Architecture
+### Architecture 🏗️
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','lineColor':'#64748B'}}}%%
 flowchart TD
-    U["Browser"] --> FE["React + Material UI + Vite"]
-    FE -->|REST API| BE["Express.js with JWT auth"]
-    BE --> DB[("MongoDB")]
+    U["Browser 🌐"] --> FE["React + Material UI + Vite ⚛️"]
+    FE -->|REST API| BE["Express.js with JWT auth 🟢"]
+    BE --> DB[("MongoDB 🍃")]
 
     classDef user fill:#DBEAFE,stroke:#2563EB,stroke-width:2px,color:#1E3A8A
     classDef fe fill:#EDE9FE,stroke:#7C3AED,stroke-width:2px,color:#4C1D95
@@ -141,22 +153,22 @@ flowchart TD
 
 ---
 
-## Features
+## Features ✨
 
 | Role | What they can do |
 |:---|:---|
-| **Student** | Search courses, enroll, watch lessons, track progress, download a PDF certificate |
-| **Teacher** | Create courses, upload `.mp4` lessons, see enrollments, edit or archive courses |
-| **Admin** | View users, remove courses, track enrollments, manage roles |
+| **Student** 🎓 | Search courses, enroll, watch lessons, track progress, download a PDF certificate |
+| **Teacher** 👨‍🏫 | Create courses, upload `.mp4` lessons, see enrollments, edit or archive courses |
+| **Admin** 🛡️ | View users, remove courses, track enrollments, manage roles |
 
 ---
 
-## Getting started
+## Getting started 🚀
 
 **You need:** Node.js 18+, npm, and MongoDB. Or use Docker and skip both.
 
 <details open>
-<summary><b>Run with Node.js</b></summary>
+<summary><b>Run with Node.js 💻</b></summary>
 
 <br/>
 
@@ -205,7 +217,7 @@ cd backend && node seed.js
 </details>
 
 <details>
-<summary><b>Run with Docker</b></summary>
+<summary><b>Run with Docker 🐳</b></summary>
 
 <br/>
 
@@ -224,7 +236,7 @@ docker compose down                        # stop everything
 </details>
 
 <details>
-<summary><b>Test accounts</b></summary>
+<summary><b>Test accounts 🔐</b></summary>
 
 <br/>
 
@@ -243,7 +255,7 @@ Created by `seed.js` for local development only.
 </details>
 
 <details>
-<summary><b>Scripts</b></summary>
+<summary><b>Scripts 🧰</b></summary>
 
 <br/>
 
@@ -260,7 +272,7 @@ Created by `seed.js` for local development only.
 </details>
 
 <details>
-<summary><b>Project structure</b></summary>
+<summary><b>Project structure 📁</b></summary>
 
 <br/>
 
@@ -279,17 +291,17 @@ learnhub/
 
 ---
 
-## Contributing
+## Contributing 🌱
 
-We want contributions that help the next person: a bug fixed, a feature you needed, docs that were unclear, or a careful review.
+We want contributions that help the next person: a bug fixed, a feature you needed, docs that were unclear, or a careful review. This is true during ECSoC and after it.
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, Segoe UI, sans-serif','lineColor':'#64748B'}}}%%
 flowchart TD
-    A["Pick an issue"] --> B["Comment and get a go-ahead"]
-    B --> C["Build and test"]
-    C --> D["Open a pull request"]
-    D --> E["Review and merge"]
+    A["Pick an issue 💡"] --> B["Comment and get a go-ahead 💬"]
+    B --> C["Build and test 🔨"]
+    C --> D["Open a pull request 📤"]
+    D --> E["Review and merge ✨"]
 
     classDef blue fill:#DBEAFE,stroke:#2563EB,stroke-width:2px,color:#1E3A8A
     classDef green fill:#DCFCE7,stroke:#16A34A,stroke-width:2px,color:#14532D
@@ -304,22 +316,22 @@ flowchart TD
 ```
 
 <details>
-<summary><b>Good first issues</b></summary>
+<summary><b>Good first issues 🟢</b></summary>
 
 <br/>
 
 | Type | What you do | Level |
 |:---|:---|:---|
-| Bug fix | Find the cause and fix it | Beginner |
-| Test | Add a unit test for an edge case | Beginner |
-| Docs | Make a confusing section clear | Easy |
-| UI polish | Improve spacing, styles, mobile layout | Easy |
-| Performance | Speed up a slow database call | Intermediate |
+| Bug fix 🐛 | Find the cause and fix it | Beginner |
+| Test 🧪 | Add a unit test for an edge case | Beginner |
+| Docs 📖 | Make a confusing section clear | Easy |
+| UI polish 🎨 | Improve spacing, styles, mobile layout | Easy |
+| Performance ⚡ | Speed up a slow database call | Intermediate |
 
 </details>
 
 <details>
-<summary><b>New to open source?</b></summary>
+<summary><b>New to open source? 🙋</b></summary>
 
 <br/>
 
@@ -331,31 +343,32 @@ Start with a `good-first-issue`, then read [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ---
 
-## Roadmap
+## Roadmap 🗺️
 
 - [x] Login and roles
 - [x] Course search and enrollment
 - [x] Video lessons and progress tracking
 - [x] PDF certificates
 - [x] Teacher dashboard and admin tools
-- [ ] Real payments (Stripe)
-- [ ] Cloud video storage (Cloudinary and CDN)
-- [ ] Activity logs and analytics
-- [ ] Automated tests (Jest, Cypress) and CI/CD
-- [ ] Accessibility (WCAG, keyboard, screen readers)
-- [ ] Performance (caching, indexing, bundle size)
-- [ ] Community features (forums, study groups)
+- [ ] Real payments (Stripe) 💳
+- [ ] Cloud video storage (Cloudinary and CDN) ☁️
+- [ ] Activity logs and analytics 📋
+- [ ] Automated tests (Jest, Cypress) and CI/CD 🧪
+- [ ] Accessibility (WCAG, keyboard, screen readers) ♿
+- [ ] Performance (caching, indexing, bundle size) ⚡
+- [ ] Community features (forums, study groups) 💬
 
 Ideas welcome. Open a Discussion.
 
 ---
 
-## Contributors
+## Contributors 👥
 
 <div align="center">
 
 <a href="https://github.com/MOHITKOURAV01"><img src="https://github.com/MOHITKOURAV01.png?size=100" width="60" height="60" alt="MOHITKOURAV01" title="MOHITKOURAV01"/></a>
 <a href="https://github.com/Jidnyasa-P"><img src="https://github.com/Jidnyasa-P.png?size=100" width="60" height="60" alt="Jidnyasa-P" title="Jidnyasa-P"/></a>
+<a href="https://github.com/sujalv28"><img src="https://github.com/sujalv28.png?size=100" width="60" height="60" alt="sujalv28" title="sujalv28"/></a>
 <a href="https://github.com/teja-311"><img src="https://github.com/teja-311.png?size=100" width="60" height="60" alt="teja-311" title="teja-311"/></a>
 <a href="https://github.com/Taniya-H"><img src="https://github.com/Taniya-H.png?size=100" width="60" height="60" alt="Taniya-H" title="Taniya-H"/></a>
 <a href="https://github.com/Aryanbuha890"><img src="https://github.com/Aryanbuha890.png?size=100" width="60" height="60" alt="Aryanbuha890" title="Aryanbuha890"/></a>
@@ -365,13 +378,13 @@ Ideas welcome. Open a Discussion.
 <a href="https://github.com/Hunter69240"><img src="https://github.com/Hunter69240.png?size=100" width="60" height="60" alt="Hunter69240" title="Hunter69240"/></a>
 <a href="https://github.com/Vachhani-Tapan"><img src="https://github.com/Vachhani-Tapan.png?size=100" width="60" height="60" alt="Vachhani-Tapan" title="Vachhani-Tapan"/></a>
 
-Thank you for making LearnHub better.
+Thank you for making LearnHub better. 💙
 
 </div>
 
 ---
 
-## Project Admin
+## Project Admin 🧑‍💼
 
 <div align="center">
 
@@ -387,7 +400,7 @@ Maintains LearnHub, supports contributors and reviews ideas.
 
 ---
 
-## License
+## License 📄
 
 MIT. Use it, change it, share it, and keep the license and copyright notice. See [`LICENSE`](LICENSE).
 
